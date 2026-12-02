@@ -1,0 +1,6 @@
+{
+  "name": "تصنيف الأرقام",
+  "description": "تطبيق أندرويد لتطبيق المواصفة الفنية لاستخراج وتصنيف أرقام 010 من عناصر p وفق المستودع المرجعي والأنماط والعلاقات مع تحليل ذكي متقدم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
